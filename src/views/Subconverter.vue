@@ -273,7 +273,11 @@ export default {
       // 配置选项
       options: {
         clientTypes: CLIENT_TYPES,
-        backendOptions: [{ value: CONSTANTS.DEFAULT_BACKEND || "http://127.0.0.1:25500/sub?" }],
+        backendOptions: [
+  { value: "https://api.v1.mk/sub?" },
+  { value: "https://sub.xeton.dev/sub?" },
+  { value: "https://api.dler.io/sub?" }
+],
         remoteConfig: REMOTE_CONFIGS
       },
 
